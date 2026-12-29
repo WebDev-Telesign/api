@@ -385,7 +385,7 @@
       "country_code": "CL",
       "country_flag": "🇨🇱",
       "allowed_to_create_trial": null,
-      "sms_pricing": 0.0157,
+      "sms_pricing": 0.0156862745,
       "voice_pricing": "Talk to sales",
       "phone_numbers_pricing": "Download pricing",
       "phonenumber_download_link": "https://trust.telesign.com/rs/592-GWW-584/images/OP-Pricing-PhoneNumbers-en.xlsx"
@@ -475,7 +475,7 @@
       "country_code": "IL",
       "country_flag": "🇮🇱",
       "allowed_to_create_trial": null,
-      "sms_pricing": 0.41,
+      "sms_pricing": 0.4100484375,
       "voice_pricing": "Talk to sales",
       "phone_numbers_pricing": "Download pricing",
       "phonenumber_download_link": "https://trust.telesign.com/rs/592-GWW-584/images/OP-Pricing-PhoneNumbers-en.xlsx"
@@ -1125,7 +1125,7 @@
       "country_code": "TN",
       "country_flag": "🇹🇳",
       "allowed_to_create_trial": null,
-      "sms_pricing": 0.6941,
+      "sms_pricing": 0.694137931,
       "voice_pricing": "Talk to sales",
       "phone_numbers_pricing": "Download pricing",
       "phonenumber_download_link": "https://trust.telesign.com/rs/592-GWW-584/images/OP-Pricing-PhoneNumbers-en.xlsx"
@@ -1695,7 +1695,7 @@
       "country_code": "LR",
       "country_flag": "🇱🇷",
       "allowed_to_create_trial": null,
-      "sms_pricing": 0.3177,
+      "sms_pricing": 0.317728125,
       "voice_pricing": "Talk to sales",
       "phone_numbers_pricing": "Download pricing",
       "phonenumber_download_link": "https://trust.telesign.com/rs/592-GWW-584/images/OP-Pricing-PhoneNumbers-en.xlsx"
@@ -2331,7 +2331,7 @@
       "phonenumber_download_link": "https://trust.telesign.com/rs/592-GWW-584/images/OP-Pricing-PhoneNumbers-en.xlsx"
     }
   ],
-  "Verification": [
+"Verification": [
     {
       "country": "United States",
       "country_code": "US",
@@ -5121,7 +5121,7 @@
       "country_code": "RE",
       "country_flag": "RE",
       "allowed_to_create_trial": null,
-      "sms_verify_pricing": null,
+      "sms_verify_pricing": 0.7,
       "verify_plus_pricing": 1.15,
       "missed_call_verification": "Talk to sales",
       "silent_verification_pricing": " Talk to sales ",
